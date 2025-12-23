@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  background: #043f45;
+  font-family: system-ui, sans-serif;
+}
+
+.game {
+  width: 360px;
+  margin: 60px auto;
+  padding: 20px;
+  background: #055a60;
+  border-radius: 12px;
+  color: #e8ffff;
+  text-align: center;
+}
+
+.stats {
+  background: #066b72;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.score-box {
+  font-size: 42px;
+  margin: 14px 0;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background: #00b7b7;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #888;
+  cursor: not-allowed;
+}
+
+/* .winner {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+.loser {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+  margin-top: 10px;
+} */
+
+.total {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.balls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.ball {
+  width: 14px;
+  height: 14px;
+  background: #9ff;
+  border-radius: 50%;
+}
+
+.win {
+  background: #0a8f4d;
+}
+
+.lose {
+  background: #8f1d1d;
+}
+
+.restart {
+  margin-top: 10px;
+  background: #ffffff;
+  color: #000c0c;
+}
+
+.result-text {
+  color: black;
+  font-weight: bold;
+}
