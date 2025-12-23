@@ -3,6 +3,7 @@ import "./App.css";
 
 export default function App() {
   const [goal, setGoal] = useState(() => Math.floor(Math.random() * 50) + 1);
+  // const [goal, setGoal] = useState(2);
   const [attempts, setAttempts] = useState(0);
   const [score, setScore] = useState(0);
   const [totalScore, setTotalScore] = useState(0);
@@ -15,9 +16,7 @@ export default function App() {
     const newAttempts = attempts + 1;
     setAttempts(newAttempts);
 
-    const remaining = goal - totalScore;
-    const maxScore = Math.min(5, remaining);
-    const generatedScore = Math.floor(Math.random() * maxScore) + 1;
+    const generatedScore = Math.floor(Math.random() * 5) + 1;  // Generates a score between 1 and 5, no need to calculate the remaining value
 
     setScore(generatedScore);
     const newTotal = totalScore + generatedScore;
@@ -37,6 +36,7 @@ export default function App() {
 
   const handleRestart = () => {
     setGoal(Math.floor(Math.random() * 50) + 1);
+    // setGoal(2);
     setAttempts(0);
     setScore(0);
     setTotalScore(0);
